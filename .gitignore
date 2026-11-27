@@ -1,0 +1,7 @@
+/.cache/
+/.venv/
+/resultats/
+/haikuEntrainement-bundle.zip
+__pycache__/
+*.pyc
+.DS_Store
